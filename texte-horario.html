@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container-geral{
+            display: grid;
+            grid-template-areas: 
+            'horario  data'
+            'materia materia'
+            'professor professor'
+            'sala sala';
+            gap: 2px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 20%;
+        }
+        .horario{
+            grid-area: horario;
+            background-color: #333;
+            color: #fff;
+            padding:5px 0;
+            border-radius: 5px;
+        }
+        .data{
+            grid-area: data;
+            background-color: #555;
+            color: #fff;
+            padding:5px 0;
+            border-radius: 5px;
+        }
+        .materia{
+            grid-area: materia;
+            background-color: #c2c0c0; 
+            padding: 5px 10% 5px 10%;
+            font-weight: bold;
+        }
+        .professor{
+            grid-area: professor;
+            background-color: #c2c0c0;
+            padding:5px 0;
+            font-size: 12px;
+        }
+        .sala{
+            grid-area: sala;
+            background-color: #555;
+            color: #fff;
+            padding:5px 0;
+            font-size: 13px;
+            border-radius: 5px;
+        }
+        h3{
+            color: #0917dc;
+        }
+        @media (min-width:1000px){
+            .container-geral{
+                width: 400px;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <h3>Horário Atual</h3>
+    <div class="container-geral">
+        <div class="horario">09:00 às 09:50</div>
+        <div class="data">Data: 22/04 a 30/06</div>
+        <div class="materia">PROGRAMAR EM LINGUAGEM INTERPRETADA</div>
+        <div class="professor">Prof. ZARAK LIMEIRA BARRETO</div>
+        <div class="sala">Sala SALA 032 CESED - CAMPUS ITARARÉ</div>
+    </div>
+    <div class="container-geral">
+        <div class="horario">09:50 às 10:15</div>
+        <div class="data">Data: 22/04 a 30/06</div>
+        <div class="materia">PROGRAMAR EM LINGUAGEM INTERPRETADA</div>
+        <div class="professor">Prof. ZARAK LIMEIRA BARRETO</div>
+        <div class="sala">Sala SALA 032 CESED - CAMPUS ITARARÉ</div>
+    </div>
+    <div class="container-geral">
+        <div class="horario">10:25 às 11:00</div>
+        <div class="data">Data: 22/04 a 30/06</div>
+        <div class="materia">PROGRAMAR EM LINGUAGEM INTERPRETADA</div>
+        <div class="professor">Prof. ZARAK LIMEIRA BARRETO</div>
+        <div class="sala">Sala SALA 032 CESED - CAMPUS ITARARÉ</div>
+    </div>
+    <div class="container-geral">
+        <div class="horario">11:00 às 11:40</div>
+        <div class="data">Data: 22/04 a 30/06</div>
+        <div class="materia">PROGRAMAR EM LINGUAGEM INTERPRETADA</div>
+        <div class="professor">Prof. ZARAK LIMEIRA BARRETO</div>
+        <div class="sala">Sala SALA 032 CESED - CAMPUS ITARARÉ</div>
+    </div>
+</body>
+</html>

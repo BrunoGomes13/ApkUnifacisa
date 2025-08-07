@@ -1,0 +1,189 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.navbar.navbar-expand-lg.bg-body-tertiary {
+  padding: 0;
+}
+
+.container-fluid {
+  background-color: #137ee2;
+  padding: 10px;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.navbar-toggler {
+  color: #fff;
+  border-color: #fff;
+}
+
+/* Icones */
+#icones {
+  display: flex;
+  justify-items: end;
+}
+
+.fa-bell {
+  padding-left: 25px;
+  color: #fff;
+}
+
+.fa-headphones {
+  padding-left: 150px;
+  color: #fff;
+}
+
+/* Imagens */
+.imagem-unifacisa img {
+  height: 50px;
+  padding-bottom: 10px;
+  filter: brightness(0) invert(1);
+}
+/* NOme */
+.nome {
+  text-align: center;
+  color: #137ee2;
+}
+/* Menu aberto */
+#offcanvasNavbar{
+  width: 85%;
+}
+.cabecalho{
+  padding: 15px;
+  background: linear-gradient(to right, #137ee2, #0518c1);
+}
+.cabecalho .dados{
+  color:#fff;
+}
+.cabecalho p{
+  color:#fff 
+}
+.sigla{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid #000;
+  height: 70px;
+  width: 70px;
+  font-size: 30px;
+  color: #007bff;
+  font-weight: bolder;
+  background-color: #fff;
+}
+.offcanvas-body {
+  height: 100vh;
+}
+.menu-itens, .menu-itens-sair {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px 12px 0;
+  gap: 15px;
+}
+.menu-itens i {
+  font-size: 20px;
+  color: #2c61db; 
+  min-width: 24px;
+  text-align: center;
+}
+
+.menu-itens p, .menu-itens-sair p {
+  margin: 0;
+  font-size: 15px;
+  color: #333;
+  white-space: nowrap;
+  font-weight: bold;
+}
+.menu-itens-sair{
+  background-color: #fff;
+  border-top: 1px solid #000;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  z-index: 1;
+  width: 85%;
+  padding: 12px 16px 12px 24px;
+  gap: 15px;
+}
+
+/* Informaçoes */
+.contexto-educacional {
+  background: #e0e0e0;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contexto-educacional h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.info-box {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.info-text {
+  text-align: left;
+}
+
+.info-text p {
+  margin: 5px 0;
+  font-size: 18px;
+  color: #337ab7;
+}
+.info-text p.situacao {
+  font-size: 16px;
+}
+.info-icon {
+  font-size: 24px;
+  color: #337ab7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* Dinheiro */
+.circulo {
+  width: 80px;
+  height: 80px;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px;
+  font-size: 30px;
+  color: #007bff;
+}
+p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #333;
+}
+.container {
+  margin-top: 50px;
+}
+
+.col {
+  margin: 0 15px;
+}
+
+/* REsposividade */
+@media (max-width:400px) {
+  .col {
+    margin: 0 5px;
+  }
+}
